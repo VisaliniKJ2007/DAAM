@@ -1,0 +1,19 @@
+{
+  "name": "daams",
+  "version": "1.0.0",
+  "description": "Digital Asset Access Management System",
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install:all": "npm run install:server && npm run install:client",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm start",
+    "start:server": "cd server && npm start",
+    "build:client": "cd client && npm run build",
+    "setup-db": "cd server && npm run setup-db",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["asset-management", "file-storage", "rbac", "nodejs", "react"],
+  "license": "MIT"
+}
